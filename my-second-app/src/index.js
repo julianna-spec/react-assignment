@@ -3,12 +3,11 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Child from './Child';
 
 const root = ReactDOM.createRoot(document.getElementById('wunmi'));
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <Child/>
 );
 
 // If you want to start measuring performance in your app, pass a function
